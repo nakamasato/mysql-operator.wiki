@@ -27,6 +27,7 @@ Used commands:
 - https://zdyxry.github.io/2019/09/13/Kubernetes-%E5%AE%9E%E6%88%98-Operator-Finalizers/
 - https://sdk.operatorframework.io/docs/building-operators/golang/advanced-topics/
 ## Webhook
+- https://docs.giantswarm.io/advanced/custom-admission-controller/
 - https://sdk.operatorframework.io/docs/building-operators/golang/webhook
 - https://zoetrope.github.io/kubebuilder-training/controller-runtime/webhook.html
 
